@@ -27,8 +27,11 @@
 - 🔥 **Giao diện Thông tin nhân vật** - Update giao diện
 - 🔥 **Giao diện Thông tin đội** - Update giao diện
 
-## 🔧 Tối Ưu hoá
-- **Không có gì thêm**
+### 🎨 Giao diện & Đồ họa
+- Làm mới hệ thống tài nguyên hình ảnh.
+- Nâng cấp chất lượng hiển thị các thành phần giao diện.
+- Cải thiện độ sắc nét của button, icon và các thành phần đồ họa.
+- Tối ưu hình ảnh, mang lại trải nghiệm trực quan tốt hơn.
 
 ## 🔒 Cam kết bảo mật
 
