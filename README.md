@@ -22,10 +22,11 @@
 - ✨ **Phá Bom Mù** – Dính bom mù giờ đây vẫn có thể nhìn được đối thủ.
 - ✨ **Vẽ Lực max** - (Lưu trạng thái) bật/tắt Vẽ lực max trên màn hình
 - ✨ **Sử dụng Item ngoài màn hình** – Tối ưu trải nghiệm người chơi...
+- ✨ **Sử dụng Kỹ năng đặc biệt ngoài màn hình** – Tối ưu trải nghiệm người chơi...
 
 ## 🔥 Update
-- 🔥 **Giao diện Thông tin nhân vật** - Update giao diện
-- 🔥 **Giao diện Thông tin đội** - Update giao diện
+- 🔥 **Tối ưu** - Auto Đập ngọc có set time mili giây
+- 🔥 **Auto ghép ngọc** - Ghép ngọc 1 click
 
 ### 🎨 Giao diện & Đồ họa
 - Làm mới hệ thống tài nguyên hình ảnh.
