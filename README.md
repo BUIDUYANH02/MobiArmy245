@@ -25,10 +25,10 @@
 - ✨ **Sử dụng Kỹ năng đặc biệt ngoài màn hình** – Tối ưu trải nghiệm người chơi...
 
 ## 🔥 Update
-- 🔥 **Tối ưu** - Auto Đập ngọc có set time mili giây
-- 🔥 **Auto ghép ngọc** - Ghép ngọc 1 click
+- 🔥 **Kẻ Góc Item** - Mưa đạn, Khoan đất 1, Chuột gắn bom
+- 🔥 **Sửa lỗi Chỉ số** - Cộng sai cải trang
 
-### 🎨 Giao diện & Đồ họa
+## 🎨 Giao diện & Đồ họa
 - Làm mới hệ thống tài nguyên hình ảnh.
 - Nâng cấp chất lượng hiển thị các thành phần giao diện.
 - Cải thiện độ sắc nét của button, icon và các thành phần đồ họa.
