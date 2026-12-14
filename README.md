@@ -23,8 +23,19 @@
 - ✨ **Vẽ Lực max** - (Lưu trạng thái) bật/tắt Vẽ lực max trên màn hình
 - ✨ **Sử dụng Item ngoài màn hình** – Tối ưu trải nghiệm người chơi...
 - ✨ **Sử dụng Kỹ năng đặc biệt ngoài màn hình** – Tối ưu trải nghiệm người chơi...
+- ✨ **Auto Đục / Auto Bắn** – Tự đi tới vị trí bắn, quét toàn bộ góc/lực/tư thế đứng, đục đất dưới địch gần nhất và chỉ bắn khi dự đoán địch rơi/tụt về hố đào.
+- ✨ **Khoan đất 2** – Đục xuyên địa hình theo từng điểm chạm, đào địch rơi khỏi bản đồ.
+- ✨ **Bom phá đất** – Ba viên bom giống nhau cùng đào hố dưới chân địch.
+- ✨ **3 tia đục (gần)** – Chỉ dành cho nhân vật Điện, dùng khi địch ở gần.
+- ✨ **Ngưng gió** – Khóa gió trong lượt bắn, dùng kèm 3 tia đục khi gặp gió ảo.
+- ✨ **Bắn x2** – Hai viên bay đồng thời, mô phỏng đúng quỹ đạo đạn để địch thật sự rơi.
+- ✨ **B52 đào địch (dự phòng)** – Bom huỷ diệt bắn thẳng vào hitbox phía trên chân địch rồi nổ đào làm địch rơi; hết góc đào thì chuyển sang **B52 bắn thẳng** vào hitbox địch.
+- ✨ **Dò trước** – Quét sẵn góc bắn từ lượt trước để đến lượt bắn nhanh hơn.
+- ✨ **Tự bắn sau khi căn** – Tự khai hỏa ngay khi căn được góc bắn; có thể tắt để tự tay bắn.
 
 ## 🔥 Update
+- 🔥 **Auto Đục / Auto Bắn** - Tự đi tới vị trí, quét góc/lực/tư thế, đục đất dưới địch và chỉ bắn khi dự đoán địch rơi.
+- 🔥 **B52 dự phòng** - Bom huỷ diệt bắn thẳng hitbox phía trên chân địch, hết góc đào thì bắn thẳng thay vì đào đất dưới chân không trúng người.
 - 🔥 **Kẻ Góc Item** - Mưa đạn, Khoan đất 1, Chuột gắn bom
 - 🔥 **Sửa lỗi Chỉ số** - Cộng sai cải trang
 
